@@ -1,0 +1,769 @@
+{
+  "text": {
+    "name": "Louise Plantin",
+    "title": "Facilitation graphique, illustration\net bande dessinée",
+    "heroAlt": "Louise Plantin en train de dessiner sur une grande feuille de papier",
+    "facilitation": "Facilitation graphique",
+    "bd": "Bande dessinée",
+    "illustration": "Illustration",
+    "about": "À propos",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "facilitationIntro": "La Facilitation Graphique (ou Scribing), c’est la transcription visuelle en temps réel d’une discussion ou d’un exposé pour favoriser l’échange, la compréhension, la réflexion et la mémorisation. Je peux intervenir sur des événements en français ou en anglais, en présentiel, distanciel ou hybride. Les dessins peuvent être vus par le public au fil de l’événement (diffusion sur écran ou dessin sur papier face à l’audience) ou bien seulement à certains moments (aux pauses / à la fin de l’événement / après l’événement…).\n\nLa facilitation graphique peut consister en une succession de petits dessins (feuilles A4 ou écrans successifs) ou en une grande fresque. Les petits dessins peuvent être assemblés en post-production pour former une grande fresque.",
+    "bdIntro": "",
+    "illustrationIntro": "",
+    "aboutTitle": "Mettre vos idées en images",
+    "aboutIntro": "",
+    "bio": "Facilitatrice graphique depuis plus de 10 ans, je travaille pour des organismes publics, des entreprises, des associations et des laboratoires de recherche. Mes sujets de prédilection sont l’écologie (climat, biodiversité, eau, énergie, one health, etc.), les enjeux de société (inégalités, soin, santé mentale, engagement, politiques publiques, etc.) et la lutte contre les discriminations (féminisme, antiracisme, etc.).\n\nJe suis également autrice de bande dessinée et j’ai récemment publié La Puissance des Mères, avec Fatima Ouassak, chez Delcourt-La Découverte (2024).\n\nAvec quatre consœurs, j’ai créé en 2023 Le Festival du Feutre, un rendez-vous national pour les professionnel·les de la facilitation graphique. Je fais également partie du Collectif du Feutre, un collectif de facilitatrices graphiques.\n\nJe vis en Bourgogne Franche-Comté et me déplace facilement pour des missions dans toute la France (et à l’étranger, sous réserve d’une accessibilité en train !).",
+    "festival": "https://www.festival-du-feutre.fr/",
+    "questions": "Foire aux questions",
+    "contactTitle": "Me contacter",
+    "contactIntro": "Vous pouvez me contacter par email à l’adresse",
+    "email": "contact@louiseplantin.fr",
+    "contactForm": "ou bien me joindre via le formulaire ci-dessous.",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "organization": "Entreprise (facultatif)",
+    "eventDate": "Date de l’événement (facultatif)",
+    "replyEmail": "Adresse email",
+    "message": "Message",
+    "appointment": "Prendre RDV",
+    "appointmentIntro": "Vous auriez besoin d’un échange pour en apprendre davantage sur ce qu’il est possible de faire, me présenter votre besoin, en savoir plus sur mes offres ?",
+    "appointmentUrl": "https://cal.com/louiseplantin",
+    "more": "Plus de projets",
+    "discover": "Découvrir",
+    "send": "Envoyer",
+    "sent": "Merci, votre message a bien été enregistré."
+  },
+  "art": {
+    "accueil": "/art/accueil.webp",
+    "ampoule-faq": "/art/ampoule-faq.webp",
+    "ampoule": "/art/ampoule.webp",
+    "bloc": "/art/bloc.webp",
+    "boucle": "/art/boucle.webp",
+    "coeur": "/art/coeur.webp",
+    "contact": "/art/contact.webp",
+    "crayon-bd": "/art/crayon-bd.webp",
+    "crayon-corail": "/art/crayon-corail.webp",
+    "crayon-faq": "/art/crayon-faq.webp",
+    "crayon-long": "/art/crayon-long.webp",
+    "crayon": "/art/crayon.webp",
+    "fleche": "/art/fleche.webp",
+    "fond-bd": "/art/fond-bd.webp",
+    "fond-biographie": "/art/fond-biographie.webp",
+    "fond-contact": "/art/fond-contact.webp",
+    "fond-facilitation": "/art/fond-facilitation.webp",
+    "fond-faq": "/art/fond-faq.webp",
+    "fond-projet": "/art/fond-projet.webp",
+    "hachures": "/art/hachures.webp",
+    "menthe": "/art/menthe.webp",
+    "ovale": "/art/ovale.webp",
+    "points": "/art/points.webp",
+    "portrait": "/art/portrait.webp",
+    "question": "/art/question.webp",
+    "signature": "/art/signature.webp",
+    "souligne": "/art/souligne.webp",
+    "traits": "/art/traits.webp"
+  },
+  "faq": [
+    {
+      "question": "Quel est votre statut ? Puis-je avoir un devis ? Une facture ?",
+      "answer": "Oui, bien sûr ! J’ai le statut d’artiste-autrice, en entreprise individuelle. Je vous fournis toujours un devis avant la prestation, et une facture dès la fin de celle-ci."
+    },
+    {
+      "question": "Où êtes-vous située ?",
+      "answer": ""
+    },
+    {
+      "question": "Combien ça coûte ?",
+      "answer": "Pour les prestations de bande dessinée et d’illustration, les types de projet sont si variés qu’il m’est impossible de vous donner une estimation. Je vous conseille de m’exposer votre besoin ici afin d’avoir un devis sur mesure !\n\nPour la facilitation graphique, dans le cas d’une prestation « standard » pour un événement d’une journée, incluant le temps de préparation, un rdv de briefing, les recherches visuelles, la présence et 6 h de dessin en live sur place ainsi que la livraison des dessins et la cession des droits de diffusion, vous pouvez compter entre 1 800 et 2 500 € HT."
+    },
+    {
+      "question": "Combien de temps à l’avance faut-il réserver votre prestation ?",
+      "answer": "La plupart des client·es réservent les prestations de facilitation graphique entre 2 et 4 mois à l’avance.\nMais en fonction de la date de votre événement, il est possible qu’une semaine avant ça soit encore possible, ou que 6 mois avant la date soit déjà bookée !\nL’idéal reste de me contacter le plus en amont possible, ce qui permet, outre le fait de bloquer la date, d’inclure la facilitation graphique dans la conception de votre événement le plus tôt possible et donc de tirer parti au maximum de ma présence : cohérence visuelle avec un petit croquis sur l’invitation, signalétique pour mettre en avant les dessins sur le lieu lors de l’événement, intégration du temps de restitution orale dans le déroulé, etc."
+    },
+    {
+      "question": "Qu’est-ce que c’est, la facilitation graphique ?",
+      "answer": ""
+    },
+    {
+      "question": "Scribing, graphic recording, sketching, facilitation visuelle… Je m’y perds !",
+      "answer": ""
+    },
+    {
+      "question": "À quoi ça sert, la facilitation graphique ?",
+      "answer": ""
+    },
+    {
+      "question": "Comment se déroule une mission de facilitation graphique ?",
+      "answer": ""
+    },
+    {
+      "question": "Pouvez-vous travailler à distance ?",
+      "answer": ""
+    },
+    {
+      "question": "Papier ou numérique ?",
+      "answer": ""
+    },
+    {
+      "question": "Travaillez-vous uniquement en français ?",
+      "answer": ""
+    },
+    {
+      "question": "Travaillez-vous uniquement en France ?",
+      "answer": ""
+    }
+  ],
+  "projects": [
+    {
+      "category": "facilitation",
+      "slug": "rencontres-departementales-de-la-nature",
+      "title": "Rencontres départementales de la nature",
+      "client": "",
+      "place": "Marseille",
+      "year": "2022",
+      "description": "",
+      "tags": [
+        "Écologie",
+        "Biodiversité"
+      ],
+      "cover": "/art/nature.webp",
+      "images": [
+        "/art/strategie.webp",
+        "/art/tableau.webp",
+        "/art/solutions.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "forum-technique-vins-bordeaux",
+      "title": "14ᵉ Forum technique des vins de Bordeaux",
+      "client": "",
+      "place": "",
+      "year": "2024",
+      "description": "Évolution ou révolution ? Cap vers 2035",
+      "tags": [
+        "Agriculture",
+        "Alimentation"
+      ],
+      "cover": "/art/forum-technique-vins-bordeaux.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "prepare",
+      "title": "PREPARE",
+      "client": "",
+      "place": "",
+      "year": "2024",
+      "description": "Leviers territoriaux pour réduire l’utilisation et les risques liés aux produits phytopharmaceutiques",
+      "tags": [
+        "Écologie",
+        "Biodiversité",
+        "Agriculture"
+      ],
+      "cover": "/art/prepare.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "elisfa",
+      "title": "Petite pause",
+      "client": "Elisfa",
+      "place": "",
+      "year": "",
+      "description": "",
+      "tags": [
+        "Social"
+      ],
+      "cover": "/art/elisfa.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "assises-transition-energetique",
+      "title": "Assises européennes de la transition énergétique",
+      "client": "",
+      "place": "",
+      "year": "",
+      "description": "Plénière d’ouverture",
+      "tags": [
+        "Énergie",
+        "Écologie",
+        "Biodiversité"
+      ],
+      "cover": "/art/assises-transition-energetique.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "bm-2050",
+      "title": "BM 2050",
+      "client": "Bordeaux Métropole",
+      "place": "",
+      "year": "2019",
+      "description": " Scribing numérique de la journée de clôture du programme BM2050 (en direct)",
+      "tags": [
+        "Urbanisme & BTP"
+      ],
+      "cover": "/portfolio/35.webp",
+      "images": [
+        "/portfolio/32.webp",
+        "/portfolio/33.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "sea7",
+      "title": "Sea7",
+      "client": "Finisterre",
+      "place": "",
+      "year": "2021",
+      "description": "Sea7-Ocean Activist Camp",
+      "tags": [
+        "Écologie",
+        "Biodiversité"
+      ],
+      "cover": "/portfolio/37.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "egalite",
+      "title": "Egalité",
+      "client": "SDIS 57",
+      "place": "",
+      "year": "2021",
+      "description": "Colloque national égalité femme-homme",
+      "tags": [
+        "Social"
+      ],
+      "cover": "/portfolio/48.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "surfrider",
+      "title": "Surfrider",
+      "client": "Surfrider",
+      "place": "",
+      "year": "2021",
+      "description": "All on board for Healthy Waters",
+      "tags": [
+        "Écologie"
+      ],
+      "cover": "/portfolio/40.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "facilitation",
+      "title": "Facilitation",
+      "client": "Perso",
+      "place": "",
+      "year": "2021",
+      "description": "La facilitation graphique, qu'est-ce que c'est",
+      "tags": [],
+      "cover": "/portfolio/36.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "one-ocean",
+      "title": "One Ocean",
+      "client": "I Am Water",
+      "place": "",
+      "year": "2021",
+      "description": "Atelier en ligne One Ocean",
+      "tags": [
+        "Écologie"
+      ],
+      "cover": "/portfolio/46.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "formation-professionnelle-actes",
+      "title": "Formation professionnelle ACTES",
+      "client": "Campus de la Transition",
+      "place": "",
+      "year": "2020",
+      "description": "",
+      "tags": [
+        "Écologie"
+      ],
+      "cover": "/portfolio/47.webp",
+      "images": [
+        "/portfolio/45.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "stress",
+      "title": "Stress",
+      "client": "Perso",
+      "place": "",
+      "year": "2021",
+      "description": "Podcast",
+      "tags": [
+        "Social"
+      ],
+      "cover": "/portfolio/38.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "prospective-autoroutes",
+      "title": "Prospective autoroutes",
+      "client": "Léonard",
+      "place": "",
+      "year": "2019",
+      "description": "Scribing numérique en direct pendant une réunion de travail",
+      "tags": [
+        "Urbanisme & BTP"
+      ],
+      "cover": "/portfolio/41.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "dystopia",
+      "title": "Dystopia",
+      "client": "Presans",
+      "place": "",
+      "year": "2019",
+      "description": "Scribing numérique en direct d’une journée de conférences au Centre Pompidou",
+      "tags": [],
+      "cover": "/portfolio/42.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "journee-comite-jeunes",
+      "title": "Journée Comité Jeunes",
+      "client": "Artelia",
+      "place": "",
+      "year": "2018",
+      "description": "Scribing numérique en direct pendant une journée de réunion",
+      "tags": [],
+      "cover": "/portfolio/39.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "vda-days",
+      "title": "VDA Days",
+      "client": "Tolson Consulting",
+      "place": "",
+      "year": "2019",
+      "description": "Scribing numérique en direct pendant une journée de formation destinée à des responsables achats (en anglais)",
+      "tags": [],
+      "cover": "/portfolio/43.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "montessori",
+      "title": "Montessori",
+      "client": "Perso",
+      "place": "",
+      "year": "2021",
+      "description": "Montessori À La Maison",
+      "tags": [],
+      "cover": "/portfolio/34.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "facilitation",
+      "slug": "maternite",
+      "title": "Maternité",
+      "client": "Perso",
+      "place": "",
+      "year": "2020",
+      "description": "Check-list Maternité",
+      "tags": [],
+      "cover": "/portfolio/44.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "bd",
+      "slug": "perfecto",
+      "title": "Perfecto",
+      "client": "Bordeaux Sciences Agro",
+      "place": "",
+      "year": "2023",
+      "description": "Bande dessinée de vulgarisation d'un programme de recherche sur les circuits courts",
+      "tags": [
+        "Écologie",
+        "Biodiversité",
+        "Alimentation",
+        "Agriculture"
+      ],
+      "cover": "/art/perfecto.webp",
+      "images": [
+        "/art/perfecto-1.webp",
+        "/art/perfecto-2.webp",
+        "/portfolio/19.webp",
+        "/portfolio/14.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "bd",
+      "slug": "les-resistantes",
+      "title": "Les Résistantes",
+      "client": "",
+      "place": "",
+      "year": "",
+      "description": "",
+      "tags": [],
+      "cover": "/art/resistantes.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "bd",
+      "slug": "papier-recycle",
+      "title": "Papier recyclé",
+      "client": "SNCF",
+      "place": "",
+      "year": "2017",
+      "description": "Websérie de 7 épisodes de bande dessinée pour mailing hebdomadaire de communication interne",
+      "tags": [
+        "Écologie"
+      ],
+      "cover": "/portfolio/28.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "bd",
+      "slug": "prospective-reforme-des-retraites",
+      "title": "Prospective réforme des retraites",
+      "client": "Ministère de la santé et des solidarités",
+      "place": "",
+      "year": "2018",
+      "description": "Création d'une bande dessinée présentant les réformes envisagées par la concertation citoyenne",
+      "tags": [
+        "Social"
+      ],
+      "cover": "/portfolio/12.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "bd",
+      "slug": "zelie-ferdinand",
+      "title": "Zélie & Ferdinand",
+      "client": "Fanzine Camping",
+      "place": "",
+      "year": "2016",
+      "description": "",
+      "tags": [],
+      "cover": "/portfolio/9.webp",
+      "images": [
+        "/portfolio/3.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "convention-citoyenne-pour-le-climat",
+      "title": "Convention Citoyenne pour le Climat",
+      "client": "Les 150",
+      "place": "",
+      "year": "2021",
+      "description": "Illustration des propositions de la Convention Citoyenne pour le Climat",
+      "tags": [
+        "Écologie"
+      ],
+      "cover": "/portfolio/15.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "fete-des-tulipes",
+      "title": "Fête des Tulipes",
+      "client": "Mairie de Saint-Denis",
+      "place": "",
+      "year": "2018",
+      "description": "Charte graphique",
+      "tags": [],
+      "cover": "/portfolio/16.webp",
+      "images": [
+        "/portfolio/22.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "projet-geneste",
+      "title": "Projet Geneste",
+      "client": "Nodi",
+      "place": "",
+      "year": "2019",
+      "description": "Récit d’ambiance pour présenter un projet d’écoquartier à Bordeaux",
+      "tags": [
+        "Urbanisme & BTP"
+      ],
+      "cover": "/portfolio/18.webp",
+      "images": [
+        "/portfolio/21.webp",
+        "/portfolio/24.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "tapis-de-jeu",
+      "title": "Tapis de jeu",
+      "client": "Les Boardies",
+      "place": "",
+      "year": "2017",
+      "description": "Worderland",
+      "tags": [],
+      "cover": "/portfolio/10.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "journee-des-droits-des-femmes",
+      "title": "Journée des droits des femmes",
+      "client": "Elior",
+      "place": "",
+      "year": "2017",
+      "description": "Les Cheffes",
+      "tags": [
+        "Social"
+      ],
+      "cover": "/portfolio/31.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "affichage-chantier",
+      "title": "Affichage chantier",
+      "client": "Equo Vivo",
+      "place": "",
+      "year": "2018",
+      "description": "Panneau didactique",
+      "tags": [
+        "Urbanisme & BTP"
+      ],
+      "cover": "/portfolio/11.webp",
+      "images": [
+        "/portfolio/13.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "manuel-scolaire",
+      "title": "Manuel scolaire",
+      "client": "Éditions Ernst-Klett",
+      "place": "",
+      "year": "2018",
+      "description": "Salle de classe",
+      "tags": [],
+      "cover": "/portfolio/5.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "puzzle-kid-tween",
+      "title": "Puzzle Kid-Tween",
+      "client": "Décathlon",
+      "place": "",
+      "year": "2017",
+      "description": "Création d'un puzzle pour une formation interne",
+      "tags": [],
+      "cover": "/portfolio/8.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "corporate",
+      "title": "Corporate",
+      "client": "Léonard",
+      "place": "",
+      "year": "2021",
+      "description": "Série d'illustration de travaux de prospective menés avec l'UNESCO",
+      "tags": [],
+      "cover": "/portfolio/29.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "creativity-lab",
+      "title": "Creativity Lab",
+      "client": "Plush&nuggets",
+      "place": "",
+      "year": "2018",
+      "description": "Fresque murale pour une salle de créativité",
+      "tags": [],
+      "cover": "/portfolio/27.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "recits-courts",
+      "title": "Récits courts",
+      "client": "Hatier",
+      "place": "",
+      "year": "2016-2018",
+      "description": "Illustrations pour livres scolaires",
+      "tags": [],
+      "cover": "/portfolio/0.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "travaux-divers",
+      "title": "Travaux divers",
+      "client": "Hatier",
+      "place": "",
+      "year": "2016-2018",
+      "description": "Illustrations pour livres scolaires",
+      "tags": [],
+      "cover": "/portfolio/1.webp",
+      "images": [
+        "/portfolio/6.webp"
+      ],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "site-internet",
+      "title": "Site internet",
+      "client": "Bohmy",
+      "place": "",
+      "year": "2019",
+      "description": "Illustration pour présenter l’extension de manteau Bohmy",
+      "tags": [],
+      "cover": "/portfolio/4.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "livret-illustre",
+      "title": "Livret illustré",
+      "client": "Maison des Solidarités de Lyon",
+      "place": "",
+      "year": "2021",
+      "description": "Création d'un livret illustré sur le confinement",
+      "tags": [
+        "Social"
+      ],
+      "cover": "/portfolio/17.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "livret-familles",
+      "title": "Livret Familles",
+      "client": "Attraction Communication",
+      "place": "",
+      "year": "2018",
+      "description": "La prière",
+      "tags": [],
+      "cover": "/portfolio/2.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "la-messe",
+      "title": "La Messe",
+      "client": "Attraction Communication",
+      "place": "",
+      "year": "2018",
+      "description": "Illustration pour un livret à destination des familles",
+      "tags": [],
+      "cover": "/portfolio/7.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "trombinoscope",
+      "title": "Trombinoscope",
+      "client": "eSourcing",
+      "place": "",
+      "year": "2016-2019",
+      "description": "Création de portraits des membres de l'entreprise pour leurs cartes de visite",
+      "tags": [],
+      "cover": "/portfolio/23.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "babbel-magazine",
+      "title": "Babbel magazine",
+      "client": "Babbel",
+      "place": "",
+      "year": "2019",
+      "description": "Article sur la théorie Sapir-Whorf",
+      "tags": [],
+      "cover": "/portfolio/25.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "flyer-accueil",
+      "title": "Flyer accueil",
+      "client": "Singa",
+      "place": "",
+      "year": "2018",
+      "description": "Visuel pour un dépliant présentant l’activité de l’association",
+      "tags": [],
+      "cover": "/portfolio/26.webp",
+      "images": [],
+      "alt": ""
+    },
+    {
+      "category": "illustration",
+      "slug": "presentation-de-la-vision-magasin",
+      "title": "Présentation de la vision magasin",
+      "client": "Décathlon",
+      "place": "",
+      "year": "2016",
+      "description": "Le match",
+      "tags": [],
+      "cover": "/portfolio/30.webp",
+      "images": [],
+      "alt": ""
+    }
+  ]
+}

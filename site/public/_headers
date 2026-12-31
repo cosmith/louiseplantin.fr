@@ -1,0 +1,12 @@
+/art/*
+  Cache-Control: public, max-age=604800
+/portfolio/*
+  Cache-Control: public, max-age=604800
+/fonts/*
+  Cache-Control: public, max-age=2592000
+/admin/*
+  Cache-Control: private, no-store
+/*
+  X-Content-Type-Options: nosniff
+https://test.louiseplantin.fr/*
+  X-Robots-Tag: noindex, nofollow, noarchive

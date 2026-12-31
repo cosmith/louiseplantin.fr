@@ -1,39 +1,34 @@
 {
   "name": "louiseplantin.fr",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "homepage": "https://www.louiseplantin.fr",
-  "dependencies": {
-    "react": "^16.8.6",
-    "react-dom": "^16.8.6",
-    "react-scripts": "^3.0.0",
-    "react-spring": "^8.0.20",
-    "react-use-gesture": "^5.0.0"
+  "type": "module",
+  "engines": {
+    "node": ">=24"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "predeploy": "yarn build",
-    "deploy": "gh-pages -d build"
+    "assets": "node site/scripts/prepare.mjs",
+    "dev": "npm run assets && node --watch site/scripts/local.mjs",
+    "build": "npm run assets && cf build",
+    "check:cloudflare": "npm run assets && cf deploy --dry-run",
+    "test": "npm run assets && node --test site/tests/*.test.mjs",
+    "test:browser": "npm run assets && node site/tests/browser.mjs",
+    "test:preview": "node site/tests/preview.mjs",
+    "audit:local": "npm run assets && node site/scripts/audit.mjs",
+    "test:worker": "npm run build && node site/tests/cloudflare.mjs"
   },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "dependencies": {
+    "jose": "6.3.1"
   },
   "devDependencies": {
-    "gh-pages": "^2.0.1"
+    "@cloudflare/vite-plugin": "2.2.3",
+    "@fontsource/mali": "6.0.2",
+    "cf": "1.4.0",
+    "chrome-launcher": "1.2.3",
+    "lighthouse": "13.9.1",
+    "miniflare": "5.20261217.1",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6",
+    "vite": "8.4.6"
   }
 }

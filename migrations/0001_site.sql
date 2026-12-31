@@ -1,0 +1,17 @@
+CREATE TABLE IF NOT EXISTS site (
+  id INTEGER PRIMARY KEY CHECK(id = 1),
+  revision INTEGER NOT NULL,
+  content TEXT
+);
+INSERT OR IGNORE INTO site (id, revision) VALUES (1, 0);
+
+CREATE TABLE IF NOT EXISTS messages (
+  id INTEGER PRIMARY KEY,
+  sent TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  firstName TEXT NOT NULL,
+  lastName TEXT NOT NULL,
+  organization TEXT NOT NULL,
+  eventDate TEXT NOT NULL,
+  email TEXT NOT NULL,
+  message TEXT NOT NULL
+);

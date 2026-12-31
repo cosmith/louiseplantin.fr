@@ -1,0 +1,41 @@
+.admin { color: var(--ink); font: 16px/1.5 system-ui,sans-serif; background: #f5faf9 }
+.admin header { border-bottom: 1px solid #d5e4e3; gap: 12px; height: auto; padding: 12px 5vw; flex-wrap: wrap }
+.admin header strong { color: var(--teal) }
+.admin #preview { margin-left: auto }
+.admin main { display: grid; grid-template-columns: 220px minmax(0, 730px); justify-content: center; gap: 4vw; align-items: start; padding: 30px 5vw; overflow: visible }
+.admin nav { display: grid; gap: 5px; position: sticky; top: 125px }
+.admin nav button { text-align: left; background: transparent; color: var(--ink) }
+.admin nav button:hover,.admin nav button[aria-pressed=true] { background: #cdeee9; color: #134d4c }
+.admin #editor { min-width: 0; background: white; padding: clamp(18px,3vw,48px); border: 1px solid #d5e4e3; border-radius: 12px }
+.admin #editor > * + *, .admin details > * + * { margin-top: 20px }
+.admin h1 { font-size: 41px }
+.admin h2 { font-size: 29px }
+.admin input,.admin textarea,.admin select { border-color: #9aafac; padding-inline: 12px }
+.admin .pair, .admin .image-editor { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px }
+.admin .image-editor { grid-template-columns: 26% minmax(0,1fr); align-items: center; padding: 14px; background: #f4f8f7; border-radius: 6px }
+.admin .image-editor img { margin: auto; width: 100%; max-height: 170px; object-fit: contain }
+.admin .upload { min-width: 0 }
+.admin .upload:only-child,.admin .actions { grid-column: 1/-1 }
+.admin .actions { display: flex; flex-wrap: wrap; gap: 8px }
+.admin .actions button,.admin .remove { font-size: 14px; padding: .5em .9em }
+.admin button.secondary,.admin #preview { background: #e4f2f1; color: #045c58 }
+.admin button.remove { background: #fff0eb; color: #923323; margin-left: auto }
+.admin details, .admin article { padding: 1em 0; border-top: 1px solid #d5e4e3 }
+.admin article p { white-space: pre-wrap }
+.admin article button { display: block }
+.admin #status { position: sticky; top: 69px; text-align:center; font-weight: 600; background: #ffdece; padding: 10px 5vw; z-index: 4 }
+@media (max-width:760px) {
+  .admin main { display: block; padding: 12px 4vw 32px }
+  .admin nav { position: static; display: flex; gap: 5px; flex-wrap: wrap; padding-bottom: 12px }
+  .admin nav button { padding: 6px 9px; font-size: 14px }
+  .admin header { padding: 7px 3vw; gap: 6px; font-size: 13px }
+  .admin header strong { display: none }
+  .admin header button { font-size: 13px; padding: .55em }
+  .admin #editor { padding: 16px }
+  .admin .pair { grid-template-columns: 1fr }
+  .admin #status { top: 59px; font-size: 14px }
+  .admin .actions { gap: 4px }
+  .admin .actions button { padding-inline: 7px }
+  .admin .image-editor { padding: 6px; gap: 8px }
+  .admin input[type=file] { font-size: 13px; padding: 6px }
+}

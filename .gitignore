@@ -21,3 +21,16 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Cloudflare and local preview
+.cloudflare/
+.wrangler/
+.dev.vars*
+.env
+.env.*
+dist/
+site/public/portfolio/
+site/public/fonts/
+site/.local/
+test-results/
+site/public/favicon.ico
