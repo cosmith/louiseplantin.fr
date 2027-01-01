@@ -26,7 +26,7 @@ async function verifyEditor(request, env) {
 
 export default {
   async fetch(request, env) {
-    if (new URL(request.url).hostname !== 'test.louiseplantin.fr') {
+    if (new URL(request.url).hostname !== 'test-v3.louiseplantin.fr') {
       return new Response(null, { status: 404 })
     }
     const response = await handle(request, env, verifyEditor)

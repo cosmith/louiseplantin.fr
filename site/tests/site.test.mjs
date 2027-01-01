@@ -7,7 +7,7 @@ import worker, { isEditor } from '../server/worker.js'
 import { localBindings } from '../scripts/local.mjs'
 import seed from '../content.json' with { type:'json' }
 
-const origin = 'https://test.louiseplantin.fr'
+const origin = 'https://test-v3.louiseplantin.fr'
 const request = (path, method = 'GET', body, from = origin) => new Request(origin+path,{
   method, body: body && (body instanceof Uint8Array ? body : JSON.stringify(body)),
   headers:{ Origin:from, 'Content-Type':'application/json', Accept:'application/json' },
@@ -75,7 +75,7 @@ test('Accès limité aux adresses exactes, même avec deux éditeurs', async () 
 
 test('Sans configuration Access, la version Cloudflare ne permet aucune administration', async () => {
   const env = localBindings()
-  for (const host of ['louiseplantin.fr','www.louiseplantin.fr','example.workers.dev']) {
+  for (const host of ['test.louiseplantin.fr','louiseplantin.fr','www.louiseplantin.fr','example.workers.dev']) {
     assert.equal((await worker.fetch(new Request('https://' + host + '/'),env)).status,404)
   }
   for (const path of ['/admin','/admin/','/admin/content','/admin/image','/admin/messages','/admin/preview']) {

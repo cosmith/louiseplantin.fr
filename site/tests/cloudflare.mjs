@@ -6,7 +6,8 @@ import data from '../content.json' with { type: 'json' }
 
 const root = '.cloudflare/output/v1/workers/default/'
 const config = JSON.parse(readFileSync(root+'worker.config.json'))
-assert.deepEqual(config.domains, ['test.louiseplantin.fr'])
+assert.equal(config.name,'louiseplantin-test-v3')
+assert.deepEqual(config.domains, ['test-v3.louiseplantin.fr'])
 assert.equal(config.workersDev,false)
 assert.equal(config.previewUrls,false)
 const database = Boolean(config.env?.DB)
@@ -36,7 +37,7 @@ try {
   const paths = ['/', ...Object.values(sections).map(s=>'/' + s),
     ...data.projects.map(p=>'/' + sections[p.category] + '/' + p.slug)]
   async function get(path) {
-    const response = await mf.dispatchFetch('https://test.louiseplantin.fr'+path)
+    const response = await mf.dispatchFetch('https://test-v3.louiseplantin.fr'+path)
     const body = await response.arrayBuffer()
     return { status:response.status, headers: response.headers, body }
   }

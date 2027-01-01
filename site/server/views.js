@@ -1,4 +1,5 @@
 import { categories, sections } from './model.js'
+import originals from '../../src/images.json' with { type:'json' }
 
 const entities = { '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&#39;' }
 const esc = s => String(s).replace(/[<>&"']/g, c => entities[c])
@@ -21,7 +22,7 @@ function head(title, description, photo, admin = false) {
     <title>${esc(title)}</title>
     <meta name="description" content="${esc(description)}">
     <meta property="og:title" content="${esc(title)}">
-    <meta property="og:image" content="https://test.louiseplantin.fr${photo}">
+    <meta property="og:image" content="https://test-v3.louiseplantin.fr${photo}">
     <link rel="icon" href="/crayon.svg" type="image/svg+xml">
     <link rel="preload" href="/fonts/mali.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/site.css">
@@ -44,23 +45,53 @@ function header(data, active) {
   </header>`
 }
 
+const onward = `<svg class="onward" viewBox="0 0 32 22" fill="none" stroke="currentColor"
+  stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M2 12Q18 9 29 10M20 3L29 10Q25 13 20 19"/></svg>`
+
+function footer(data, backHome) {
+  const { text } = data
+  return `<footer>
+    ${art(data,'crayon-corail')}
+    ${backHome ? `<a href="/">Retour à l’accueil ${onward}</a>`
+      : `<a href="/contact">Parlons de votre projet ${onward}</a>`}
+    <a class="email" href="mailto:${esc(text.email)}">${esc(text.email)}</a>
+  </footer>`
+}
+
 function home(data) {
   const { text, art: images } = data
+  const previews = { facilitation:'elisfa', illustration:'projet-geneste', bd:'perfecto' }
+  const entries = Object.entries(previews).map(([category,slug]) => {
+    const items = data.projects.filter(p => p.category === category)
+    const item = items.find(p => p.slug === slug) || items[0]
+    return `<a href="/${sections[category]}">
+      ${item ? `<img src="${thumb(item.cover)}" alt="">` : ''}
+      ${esc(text[category])} ${onward}</a>`
+  })
   return `<div class="hero">
     <picture><source media="(max-width: 860px)" srcset="${thumb(images.accueil)}">
       <img width="6696" height="2573" fetchpriority="high" src="${images.accueil}" alt="${esc(text.heroAlt)}">
     </picture>
     ${art(data,'boucle','traits','crayon-corail')}
   </div>
-  <h1>${esc(text.title)}</h1>
-  ${art(data,'menthe')}`
+  <div class="home-intro">
+    <h1>${esc(text.title).replace(/ en images$/, ' <span>en images</span>')}</h1>
+    <div class="entries">${entries.join('')}</div>
+  </div>`
+}
+
+function dimensions(src) {
+  const match = /^\/portfolio\/(\d+)\.webp$/.exec(src)
+  const image = match && originals[match[1]]
+  return image ? `width="${image.width}" height="${image.height}"` : ''
 }
 
 function cards(projects, labels = true) {
   return projects.map((p,i) => `<a class="card ${p.category}" href="${path(p)}" ${labels ? '' : 'aria-label="' + esc(p.title) + '"'}>
-    <picture>${labels && p.category !== 'facilitation' ? `<source media="(max-width: 525px)" srcset="${small(p.cover)}">` : ''}
-    <img src="${labels ? thumb(p.cover) : small(p.cover)}" alt="" ${i < 2 && labels ? 'fetchpriority="high"' : 'loading="lazy" fetchpriority="low"'} decoding="async"></picture>
-    ${labels ? `<span>${esc([p.title,p.year].filter(Boolean).join(', '))}</span>` : ''}
+    <picture><img src="${labels && i === 0 ? p.cover : thumb(p.cover)}" alt="" ${dimensions(p.cover)}
+      ${i < 2 && labels ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></picture>
+    ${labels ? `<span>${esc(p.title)}</span><small>${esc([p.client || p.place,p.year].filter(Boolean).join(' · '))}</small>` : ''}
   </a>`).join('')
 }
 
@@ -69,13 +100,22 @@ function collection(data, c, selected) {
   const tags = [...new Set(all.flatMap(p => p.tags))]
   if (!tags.includes(selected)) selected = ''
   const visible = selected ? all.filter(p => p.tags.includes(selected)) : all
+  const [lead, ...details] = data.text[c+'Intro'].trim().split(/\n\n+/)
   return `<div class="collection ${c}">
-    ${c === 'bd' ? art(data,'fond-bd','coeur','points','crayon-bd') : art(data,'fond-facilitation')}
-    <div class="intro"><h1>${esc(data.text[c])}</h1>${paragraphs(data.text[c+'Intro'])}</div>
-    ${tags.length ? `<div class="tags" role="group" aria-label="Filtrer par thème">
-      ${['',...tags].map(t => `<a href="${filterUrl(c,t)}" ${selected === t ? 'aria-current="true"' : ''}>${esc(t || 'Tout')}</a>`).join('')}
-    </div>` : ''}
-    <div class="grid">${cards(visible)}</div>
+    ${art(data,c === 'bd' ? 'fond-bd' : 'fond-facilitation')}
+    <div class="intro"><h1>${esc(data.text[c])}</h1>${paragraphs(lead)}
+      ${details.length ? `<details><summary>Comment ça se passe ?</summary>${paragraphs(details.join('\n\n'))}</details>` : ''}
+    </div>
+    <div class="collection-tools">
+      <span>${visible.length} projet${visible.length > 1 ? 's' : ''}</span>
+      ${tags.length ? `<details class="filters" ${selected ? 'open' : ''}>
+        <summary><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 7h3m6 0h11M2 17h11m6 0h3"/><circle cx="8" cy="7" r="2.7"/><circle cx="16" cy="17" r="2.7"/></svg> Filtrer par thème</summary>
+        <div class="tags">
+          ${['',...tags].map(t => `<a href="${filterUrl(c,t)}" ${selected === t ? 'aria-current="true"' : ''}>${esc(t || 'Tout')}</a>`).join('')}
+        </div>
+      </details>` : ''}
+    </div>
+    <div class="grid${!selected && visible.length >= 3 ? ' selection' : ''}">${cards(visible)}</div>
   </div>`
 }
 
@@ -95,7 +135,6 @@ function project(data, p) {
   const controls = slides.length > 1 ? arrow(-1,'Image précédente') + arrow(1,'Image suivante') : ''
   const alt = esc(p.alt || p.title)
   return `<article class="project ${p.category}">
-    ${bd ? '' : art(data,'fond-projet','ovale')}
     <a class="back" href="/${sections[p.category]}">‹ ${esc(text[p.category])}</a>
     <div class="project-feature${solo ? ' solo' : ''}">
       <div class="project-head${separateCover ? ' with-cover' : ''}">
@@ -117,22 +156,33 @@ function project(data, p) {
         <div class="stage">
           ${controls}
           <a id="zoom" href="${slides[0]}" aria-label="Agrandir l’image">
-            <img src="${coverOnly ? p.cover : thumb(slides[0])}" fetchpriority="high" alt="${coverOnly ? 'Couverture · ' : ''}${alt}">
+            <img src="${slides[0]}" fetchpriority="high" alt="${coverOnly ? 'Couverture · ' : ''}${alt}">
           </a>
           ${bd && slides.length > 1 ? `<a id="facing" href="${slides[1]}" aria-label="Agrandir la page de droite">
-            <img src="${thumb(slides[1])}" alt="${alt} — 2" loading="lazy"></a>` : ''}
+            <img src="${slides[1]}" alt="${alt} — 2" loading="lazy"></a>` : ''}
         </div>
-        ${slides.length > 1 ? `<span class="counter" aria-live="polite">1 / ${slides.length}</span>
+        <div class="gallery-tools">
+          ${slides.length > 1 ? `<span class="counter" aria-live="polite">1 / ${slides.length}</span>` : ''}
+          <button type="button" class="expand" aria-haspopup="dialog">Agrandir <span aria-hidden="true">⤢</span></button>
+        </div>
+        ${slides.length > 1 ? `
         <div class="thumbs">
-          ${slides.map((src,i) => `<a href="${src}" data-slide="${thumb(src)}" aria-label="Afficher l’image ${i+1}" ${i ? '' : 'aria-current="true"'}>
+          ${slides.map((src,i) => `<a href="${src}" aria-label="Afficher l’image ${i+1}" ${i ? '' : 'aria-current="true"'}>
             <img src="${small(src)}" loading="lazy" fetchpriority="low" alt=""></a>`).join('')}
         </div>` : ''}
         <dialog aria-label="Image agrandie">
           <button type="button" class="close" aria-label="Fermer" autofocus>×</button>
-          ${controls}<img alt="${alt}"><a class="original" href="${slides[0]}" target="_blank" rel="noopener">Taille réelle ↗</a>
+          ${controls}<div class="viewer"><img draggable="false" alt="${alt}"></div>
+          <div class="magnification">
+            <button type="button" data-scale="-1" aria-label="Réduire">−</button>
+            <button type="button" data-scale="0" aria-label="Réinitialiser le zoom">100 %</button>
+            <button type="button" data-scale="1" aria-label="Agrandir">+</button>
+          </div>
         </dialog>
       </div>
     </div>
+    <div class="invitation"><span>${bd ? 'Une histoire à raconter ?' : p.category === 'facilitation' ? 'Vous organisez un événement ?' : 'Une idée à illustrer ?'}</span>
+      <a href="/contact">Parlons de votre projet ${onward}</a></div>
     ${others.length ? `<h2><a href="/${sections[p.category]}">${esc(text.more)} · ${esc(text[p.category])}</a></h2>
       <div class="grid related">${cards(others,false)}</div>` : ''}
     <h2><a href="/${sections[next]}">${esc(text.discover)} · ${esc(text[next])}</a></h2>
@@ -214,7 +264,7 @@ export function page(url, data, withForm = true) {
   const body = `${head(title, description, p?.cover || data.art.accueil)}
     <body>${header(data,key)}<main id="contenu" class="${!parts.length ? 'home' : ''}">
     ${main || '<h1>Page introuvable</h1><a href="/">Retour à l’accueil</a>'}
-    </main></body></html>`
+    </main>${footer(data, Boolean(p) || key === 'contact')}</body></html>`
   return { body, status: main ? 200 : 404 }
 }
 

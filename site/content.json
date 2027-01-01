@@ -1,7 +1,7 @@
 {
   "text": {
     "name": "Louise Plantin",
-    "title": "Facilitation graphique, illustration\net bande dessinée",
+    "title": "Mettre vos idées en images",
     "heroAlt": "Louise Plantin en train de dessiner sur une grande feuille de papier",
     "facilitation": "Facilitation graphique",
     "bd": "Bande dessinée",
@@ -9,10 +9,10 @@
     "about": "À propos",
     "faq": "FAQ",
     "contact": "Contact",
-    "facilitationIntro": "La Facilitation Graphique (ou Scribing), c’est la transcription visuelle en temps réel d’une discussion ou d’un exposé pour favoriser l’échange, la compréhension, la réflexion et la mémorisation. Je peux intervenir sur des événements en français ou en anglais, en présentiel, distanciel ou hybride. Les dessins peuvent être vus par le public au fil de l’événement (diffusion sur écran ou dessin sur papier face à l’audience) ou bien seulement à certains moments (aux pauses / à la fin de l’événement / après l’événement…).\n\nLa facilitation graphique peut consister en une succession de petits dessins (feuilles A4 ou écrans successifs) ou en une grande fresque. Les petits dessins peuvent être assemblés en post-production pour former une grande fresque.",
-    "bdIntro": "",
-    "illustrationIntro": "",
-    "aboutTitle": "Mettre vos idées en images",
+    "facilitationIntro": "Je dessine en direct les idées qui émergent de vos ateliers, débats et conférences.\n\nSur papier ou sur écran, je transforme les échanges en une grande fresque ou en une série de dessins. Vous pouvez les découvrir au fil de la discussion, pendant les pauses ou à la fin de la rencontre.\n\nJ’interviens en français et en anglais, sur place, à distance ou en format hybride. Après l’événement, je peux aussi réunir les dessins en une seule fresque à partager.",
+    "bdIntro": "Des circuits courts à la réforme des retraites, je raconte en cases et en bulles les sujets qui nous traversent.",
+    "illustrationIntro": "Des affiches, des livres et des jeux pour raconter, expliquer ou donner envie de regarder de plus près.",
+    "aboutTitle": "À propos",
     "aboutIntro": "",
     "bio": "Facilitatrice graphique depuis plus de 10 ans, je travaille pour des organismes publics, des entreprises, des associations et des laboratoires de recherche. Mes sujets de prédilection sont l’écologie (climat, biodiversité, eau, énergie, one health, etc.), les enjeux de société (inégalités, soin, santé mentale, engagement, politiques publiques, etc.) et la lutte contre les discriminations (féminisme, antiracisme, etc.).\n\nJe suis également autrice de bande dessinée et j’ai récemment publié La Puissance des Mères, avec Fatima Ouassak, chez Delcourt-La Découverte (2024).\n\nAvec quatre consœurs, j’ai créé en 2023 Le Festival du Feutre, un rendez-vous national pour les professionnel·les de la facilitation graphique. Je fais également partie du Collectif du Feutre, un collectif de facilitatrices graphiques.\n\nJe vis en Bourgogne Franche-Comté et me déplace facilement pour des missions dans toute la France (et à l’étranger, sous réserve d’une accessibilité en train !).",
     "festival": "https://www.festival-du-feutre.fr/",
@@ -123,7 +123,7 @@
       "client": "",
       "place": "Marseille",
       "year": "2022",
-      "description": "",
+      "description": "Quatre dessins pour suivre les échanges sur la biodiversité, de la stratégie départementale aux solutions fondées sur la nature.",
       "tags": [
         "Écologie",
         "Biodiversité"
@@ -412,7 +412,7 @@
       "client": "Bordeaux Sciences Agro",
       "place": "",
       "year": "2023",
-      "description": "Bande dessinée de vulgarisation d'un programme de recherche sur les circuits courts",
+      "description": "Comment fonctionnent les circuits courts alimentaires sur un territoire ? Cette bande dessinée met en images les résultats du programme de recherche Perfecto.",
       "tags": [
         "Écologie",
         "Biodiversité",
@@ -508,7 +508,7 @@
       "client": "Mairie de Saint-Denis",
       "place": "",
       "year": "2018",
-      "description": "Charte graphique",
+      "description": "Pour la Fête des Tulipes, j’ai dessiné une foule de petits personnages et de fleurs qui se déploient sur l’affiche et ses déclinaisons.",
       "tags": [],
       "cover": "/portfolio/16.webp",
       "images": [

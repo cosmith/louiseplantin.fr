@@ -1,6 +1,6 @@
 # Louise Plantin
 
-Portfolio en français pour `test.louiseplantin.fr`. Le Worker Cloudflare génère le HTML. Les photos, dessins, polices, styles et scripts sont servis comme fichiers statiques. L’édition ne demande aucune compilation du site.
+Portfolio en français pour `test-v3.louiseplantin.fr`. Le Worker Cloudflare génère le HTML. Les photos, dessins, polices, styles et scripts sont servis comme fichiers statiques. Cette branche v3 utilise le contenu de `site/content.json` et un Worker distinct de la v2.
 
 ## Aperçu local
 
@@ -13,13 +13,13 @@ npm run dev
 
 - [Site local](http://127.0.0.1:4321/) et [éditeur local](http://127.0.0.1:4321/admin)
 - Le serveur de développement écoute uniquement sur l’interface locale. Il n’authentifie personne. Ne pas l’exposer à Internet ni l’utiliser avec des données personnelles réelles.
-- La [préversion Cloudflare](https://test.louiseplantin.fr/) lit le contenu dans D1 et masque le formulaire. Le lien de rendez-vous ouvre le [profil Cal.com de Louise](https://cal.com/louiseplantin). Le sous-domaine de test est configuré en `noindex`.
+- La [préversion Cloudflare](https://test-v3.louiseplantin.fr/) affiche les projets intégrés sans ouvrir l’administration ni le formulaire. Le lien de rendez-vous ouvre le [profil Cal.com de Louise](https://cal.com/louiseplantin). Le sous-domaine de test est configuré en `noindex`.
 - Les changements locaux restent dans `site/.local/preview.sqlite`, hors de Git et de l’artefact Cloudflare. La version Cloudflare ne contient pas ce serveur de développement.
-- Le contenu initial est dans [site/content.json](site/content.json). La base D1 de test a reçu une copie initiale de ce fichier. Ensuite, modifier le fichier initial ne remplace pas le contenu déjà enregistré.
+- Le contenu initial est dans [site/content.json](site/content.json). En local, modifier le fichier initial ne remplace pas le contenu déjà enregistré dans SQLite. La v3 publiée ne partage ni les données ni les accès de la v2.
 
 ## Éditer le site
 
-Pour modifier la préversion, ouvrir [l’administration en ligne](https://test.louiseplantin.fr/admin). Saisir l’adresse autorisée de Louise ou de Corentin, choisir **Send login code** et entrer le code reçu par email. Pour fermer la session, choisir **Déconnexion**.
+Ouvrir [l’administration locale](http://127.0.0.1:4321/admin). L’édition ne touche que la version locale. Pour modifier la préversion publique, mettre à jour le contenu de la branche et redéployer le Worker v3.
 
 Les onglets de l’administration donnent accès aux textes, à la navigation, aux images, aux questions et aux projets. Les changements restent en mémoire jusqu’au bouton **Enregistrer**. Celui-ci met à jour le site de l’environnement courant. **Aperçu** ouvre la page choisie dans un nouvel onglet. Un conflit de versions bloque l’écrasement d’une sauvegarde plus récente.
 
@@ -37,7 +37,7 @@ Les illustrations de mise en page, les portraits, la signature et certains proje
 
 - Confirmer le titre et la date du projet de Marseille. Le dessin indique « Rencontres départementales de la nature », 2022. La maquette légende cette couverture « Journée nationale de la Terre », 2024.
 - Vérifier les planches de Perfecto, les légendes, l’ordre des projets, la biographie et les tarifs de la FAQ.
-- Fournir les textes d’introduction de Bande dessinée, Illustration et « Mettre vos idées en images », les neuf réponses manquantes et les projets récents.
+- Valider les textes d’introduction et les descriptions de Marseille, Perfecto et la Fête des Tulipes. Compléter les neuf réponses manquantes et les projets récents.
 - Avant mise en production, valider les informations de contact, les textes légaux et les informations relatives au traitement et à la durée de conservation des messages.
 
 ## Contrôles
@@ -47,12 +47,12 @@ Les illustrations de mise en page, les portraits, la signature et certains proje
 | `npm test` | Liens, filtres, contenu, validation des données, images, formulaire, accès refusés et conflits |
 | `npm run test:browser` | Parcours dans Chrome sur une base temporaire, captures de référence dans `test-results/screens/` |
 | `npm run test:worker` | Construction puis exécution des 51 pages avec workerd et Miniflare, vérification du refus de l’édition sans connexion |
-| `npm run test:preview` | Vérification HTTPS des pages publiques et des redirections vers Cloudflare Access, sans écriture |
+| `npm run test:preview` | Vérification HTTPS des pages publiques et du refus des accès administratifs, sans écriture |
 | `npm run audit:local` | Lighthouse mobile et ordinateur sur dix pages, synthèse dans `test-results/audits/index.html` |
 | `npm run check:cloudflare` | Construction et validation à blanc par `cf deploy --dry-run` |
 
-Lighthouse interroge le serveur local avec compression gzip. Les rapports sont des mesures ponctuelles, sans données terrain. Avant les ajustements de typographie et de cadrage, PageSpeed Insights a mesuré sur l’accueil 100 en performances, en accessibilité et en bonnes pratiques, et 66 en SEO en raison du blocage de l’indexation. Voir les rapports [mobile](https://pagespeed.web.dev/analysis/https-test-louiseplantin-fr/t1r5nlbby049miz63yny7y?form_factor=mobile) et [ordinateur](https://pagespeed.web.dev/analysis/https-test-louiseplantin-fr/t1r5nlbby049miz63yny7y?form_factor=desktop).
+Lighthouse interroge le serveur local avec compression gzip. Les rapports sont des mesures ponctuelles, sans données terrain.
 
-Le [guide de déploiement direct](DEPLOIEMENT.md) décrit la configuration de la préversion et de son administration. Aucune publication automatique à la compilation.
+Le [guide de déploiement direct](DEPLOIEMENT.md) décrit la configuration de la préversion v3. Aucune publication automatique à la compilation.
 
 Images © Louise Plantin. Design du site historique © Baptiste Plantin.

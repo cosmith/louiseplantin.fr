@@ -36,6 +36,12 @@ try {
       })
       if (bad.length) issues.push({width,path,bad})
       if ([390,1440].includes(width)) {
+        await page.evaluate(async () => {
+          await Promise.all([...document.images].filter(img=>img.src).map(img=>{
+            img.loading = 'eager'
+            return img.decode()
+          }))
+        })
         await page.screenshot({path:'test-results/screens/'+width+'-'+(path.slice(1).replaceAll('/','-') || 'accueil')+'.png',fullPage:true})
       }
     }
@@ -46,6 +52,13 @@ try {
   for (const width of [390,1440]) {
     const page = await device(width)
     await page.goto(origin)
+    assert.equal(await page.locator('.entries a').count(),3)
+    await page.locator('.entries a').first().click()
+    assert.ok(page.url().endsWith('/facilitation-graphique'))
+    assert.ok((await page.locator('.card img').first().boundingBox()).y < (width < 700 ? 360 : 460))
+    await page.locator('.intro summary').click()
+    assert.ok(await page.locator('.intro details p').first().isVisible())
+    await page.goto(origin)
     if (width === 390) {
       await page.click('#menu')
       assert.equal(await page.locator('#navigation a:visible').count(),6)
@@ -54,6 +67,7 @@ try {
       await page.click('#menu')
     }
     await page.click('#navigation a[href="/facilitation-graphique"]')
+    await page.locator('.filters summary').click()
     await page.locator('.tags a').filter({hasText:'Écologie'}).click()
     assert.equal(await page.locator('.card').count(),seed.projects.filter(p=>p.category==='facilitation' && p.tags.includes('Écologie')).length)
     await page.getByText('Tout',{exact:true}).click()
@@ -63,13 +77,29 @@ try {
     assert.match(await page.textContent('.counter'),/2 \/ 4/)
     await page.locator('.thumbs a').last().click()
     await page.click('#zoom')
+    await page.locator('dialog img').evaluate(img=>img.decode())
+    assert.equal(await page.locator('dialog[open] a[href]').count(),0)
+    await page.locator('[data-scale="1"]').click()
+    assert.equal(await page.locator('[data-scale="0"]').textContent(),'150 %')
+    const box = await page.locator('.viewer').boundingBox()
+    await page.mouse.move(width/2, box.y + box.height/2)
+    await page.mouse.down()
+    await page.mouse.move(width/2+40, box.y + box.height/2)
+    await page.mouse.up()
+    assert.match(await page.locator('dialog img').evaluate(img=>img.style.transform), /translate\(40px/)
+    await page.locator('[data-scale="0"]').click()
+    await page.locator('.viewer').click()
+    assert.equal(await page.locator('[data-scale="0"]').textContent(),'250 %')
     await page.keyboard.press('ArrowRight')
+    assert.equal(await page.locator('[data-scale="0"]').textContent(),'100 %')
     assert.match(await page.locator('dialog img').getAttribute('src'),/nature.webp/)
     await page.keyboard.press('ArrowLeft')
     await page.click('dialog .close')
-    await page.click('#zoom')
+    await page.click('.expand')
     await page.keyboard.press('Escape')
     assert.equal(await page.locator('dialog[open]').count(),0)
+    await page.click('.invitation a')
+    assert.ok(page.url().endsWith('/contact'))
     await page.goto(origin+'/bande-dessinee/perfecto')
     assert.equal(await page.locator('#facing').isVisible(),width > 760)
     await page.click('.stage [data-step="1"]')
